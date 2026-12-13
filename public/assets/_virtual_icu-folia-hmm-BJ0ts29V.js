@@ -1,0 +1,1 @@
+var e={B:0,E:0,M:0,S:0},t={B:{},E:{},M:{},S:{}},n={B:[``,``],E:[``,``],M:[``,``],S:[``,``]},r=``;export{n as HMM_EMIT,e as HMM_START,t as HMM_TRANS,r as T2S_PAIRS};

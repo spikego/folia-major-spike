@@ -1,0 +1,1 @@
+import{Ul as e,Wl as t}from"./bootstrap-4cbYwiYs.js";export{t as __iconData,e as default};

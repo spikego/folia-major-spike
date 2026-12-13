@@ -1,0 +1,1 @@
+var e=``,t=``,n=1;export{t as DICT_FREQS,n as DICT_TOTAL,e as DICT_WORDS};
