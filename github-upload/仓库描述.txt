@@ -1,0 +1,30 @@
+GitHub 仓库 About / Description 填写内容（复制对应语言即可）
+================================================================
+
+【原版描述（参考）】
+专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.
+
+【推荐 · 中文】（基于原版改写，保留原句式与卖点）
+专注于绚丽歌词动画的本地音乐 / Navidrome / 第三方多平台在线音乐播放器 —— folia-major 的 Android 移植修改版（SPIKE+），合并官方 v0.8.2 新功能，新增 AI 接口配置与真实品牌图标。
+
+【推荐 · 英文】（基于原版改写，保留原句式与卖点）
+A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics — an Android port of folia-major (SPIKE+), with official v0.8.2 features, AI API settings, and real brand icons.
+
+【更短版（About 有字数限制时用）】
+Folia SPIKE+：专注绚丽歌词动画的多平台音乐播放器，folia-major 的 Android 移植修改版。
+
+A multi-platform music player featuring stunning animated lyrics — Android port of folia-major (SPIKE+).
+
+----------------------------------------------------------------
+建议的 Topics（仓库标签，可多选）
+----------------------------------------------------------------
+folia  android  music-player  lyrics  android-port  spike  folium  chinese  webview
+
+----------------------------------------------------------------
+上传清单（GitHub 仓库设置里对应位置）
+----------------------------------------------------------------
+1. 仓库头像 / Logo        → logo-512.png（或 logo.svg）
+2. Social Preview（社交预览图）→ social-preview.png  （Settings → General → Social preview）
+3. About / Description    → 上面【推荐·中文】那段
+4. README.md              → 直接作为仓库根目录 README.md
+5. 网站链接（可选）        → https://github.com/chthollyphile/folia-major （上游）

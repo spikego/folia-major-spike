@@ -1,0 +1,15 @@
+# Folia · SPIKE+ —— 统一版本源（single source of truth）
+# 所有平台版本号从此处派生，避免多处手写漂移。
+# 格式：上游基线版本 + SPIKE+ 定制代号
+UPSTREAM_BASE=0.8.2
+SPIKE_RELEASE=1
+
+# 完整展示版本
+VERSION_NAME=0.8.2-spike.1
+
+# Android（versionCode 用整数，versionName 用字符串）
+ANDROID_VERSION_CODE=27
+ANDROID_VERSION_NAME=0.8.2-spike.1-android.27
+
+# 上游仓库
+UPSTREAM_REPO=https://github.com/chthollyphile/folia-major

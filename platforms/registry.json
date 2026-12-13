@@ -1,0 +1,34 @@
+{
+  "$schema": "./registry.schema.json",
+  "project": "folia-major-spike",
+  "displayName": "Folia · SPIKE+",
+  "core": {
+    "path": "folia-merge",
+    "type": "web-core",
+    "description": "平台无关的 Web/Electron 核心（官方 v0.8.2 + Android 定制合并）",
+    "buildCommand": "npm run build",
+    "outputDir": "dist"
+  },
+  "platforms": [
+    {
+      "id": "android",
+      "name": "Android",
+      "status": "active",
+      "path": "platforms/android",
+      "shell": "folia-android",
+      "webRoot": "folia-android/assets/www",
+      "buildCommand": "scripts/build.sh android",
+      "description": "WebView + 原生桥接壳，已完整实装"
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "status": "reserved",
+      "path": "platforms/windows",
+      "shell": null,
+      "webRoot": null,
+      "buildCommand": null,
+      "description": "预留平台，待接入（Electron / WebView2 / Tauri 待定）"
+    }
+  ]
+}
